@@ -227,3 +227,4 @@ The tests run on in-memory SQLite and need no MySQL. They cover:
 - Secure image uploads
 - Daily menu scheduling
 - Opening-hours logic: overnight shifts, holidays and timezone
+# MyRestaurant
